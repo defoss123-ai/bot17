@@ -14,7 +14,7 @@ python -m src.app
 ## Implemented Features
 
 - Strict layered architecture (`gui -> engine/services -> repository -> db`).
-- Multi-exchange futures adapters for Binance, Bybit, and OKX via `ccxt`.
+- Multi-exchange futures adapters for Binance, Bybit, OKX, and MEXC via `ccxt`.
 - PAPER and LIVE mode execution flow.
 - Trend-pullback strategy using EMA, RSI, ATR, spread, and volume filters.
 - Risk manager with max concurrent positions, leverage checks, and position sizing.

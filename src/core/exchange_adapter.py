@@ -10,6 +10,7 @@ SUPPORTED_EXCHANGES = {
     "binance": ccxt.binance,
     "bybit": ccxt.bybit,
     "okx": ccxt.okx,
+    "mexc": ccxt.mexc,
 }
 
 
